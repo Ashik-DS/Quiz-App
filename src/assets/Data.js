@@ -1,0 +1,86 @@
+// assets/questions.js
+
+const questions = [
+  {
+    question: "Which planet is known as the Red Planet?",
+    option1: "Earth",
+    option2: "Mars",
+    option3: "Jupiter",
+    option4: "Venus",
+    ans:2,
+  },
+  {
+    question: "What is the capital of Bangladesh?",
+    option1: "Dhaka",
+    option2: "Sylhet",
+    option3: "Chattogram",
+    option4: "Khulna",
+    ans:1,
+  },
+  {
+    question: "Who developed the theory of relativity?",
+    option1: "Isaac Newton",
+    option2: "Albert Einstein",
+    option3: "Nikola Tesla",
+    option4: "Galileo Galilei",
+    ans: 2,
+  },
+  {
+    question: "Which is the largest mammal in the world?",
+    option1: "Elephant",
+    option2: "Shark",
+    option3: "Blue Whale",
+    option4: "Giraffe",
+    ans: 3,
+  },
+  {
+    question: "Which programming language is used for web styling?",
+    option1: "HTML",
+    option2: "JavaScript",
+    option3: "Python",
+    option4: "CSS",
+    ans: 4,
+  },
+  {
+    question: "In which continent is the Sahara Desert located?",
+    option1: "Africa",
+    option2: "Asia",
+    option3: "Europe",
+    option4: "Australia",
+    ans: 1,
+  },
+  {
+    question: "Which device is used to measure temperature?",
+    option1: "Barometer",
+    option2: "Hygrometer",
+    option3: "Thermometer",
+    option4: "Speedometer",
+    ans:3,
+  },
+  {
+    question: "Which is the smallest prime number?",
+    option1: "1",
+    option2: "2",
+    option3: "3",
+    option4: "0",
+    ans: 2,
+  },
+  {
+    question: "What does HTML stand for?",
+    option1: "Hyper Trainer Markup Language",
+    option2: "Hyperlink Text Marking Language",
+    option3: "Hyper Text Markup Language",
+    option4: "High Text Machine Language",
+    ans: 3,
+  },
+  {
+    question: "Which country is famous for the Great Wall?",
+    option1: "China",
+    option2: "Japan",
+    option3: "India",
+    option4: "Korea",
+    ans: 1,
+  },
+];
+
+export default questions;
